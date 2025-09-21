@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "smartcell",
+    "slug": "smartcell",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/smartcell.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.myApp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/smartcell.png",
+        "backgroundImage": "./assets/images/smartcell.png",
+        "monochromeImage": "./assets/images/smartcell.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.myApp"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/smartcell.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/smartcell.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b358ffd9-fe68-4c4e-902e-5f9b1dbf50ab"
+      }
+    }
+  }
+}
